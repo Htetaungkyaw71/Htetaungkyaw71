@@ -8,7 +8,7 @@
 * [DevVerify](https://www.devverify.online/), a full-stack B2B SaaS platform 
 * [StackHire](https://www.stackhire.online/), a modern, end-to-end job board
 * [Chat Valley](https://chat-valley-zx8a.onrender.com), a video chat application
-<!-- * [Freekyi](https://askme-sigma.vercel.app/), free movie streaming website -->
+* [SimpleLife](https://simple-life-game.vercel.app/), a cozy top-down pixel-art farming game
 
 And see more projects on this GitHub profile!
 
